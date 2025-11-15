@@ -1,0 +1,18 @@
+# Protect admin directory
+# Uncomment and configure for production use
+
+# Option 1: Password protection
+# AuthType Basic
+# AuthName "Admin Area - Restricted Access"
+# AuthUserFile /path/to/.htpasswd
+# Require valid-user
+
+# Option 2: IP restriction (replace with your IP)
+# Order Deny,Allow
+# Deny from all
+# Allow from 127.0.0.1
+# Allow from YOUR_IP_ADDRESS
+
+# For development - no restrictions (remove in production!)
+# Allow from all
+

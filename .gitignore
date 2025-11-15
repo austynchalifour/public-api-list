@@ -1,0 +1,37 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+
+# PHP
+vendor/
+composer.phar
+
+# Cache
+cache/
+*.cache
+
+# Newsletter subscribers data (remove this line if you want to commit subscriber data)
+data/subscribers.json
+

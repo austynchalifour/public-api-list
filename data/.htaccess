@@ -1,0 +1,6 @@
+# Protect data directory
+# Prevent direct access to JSON files
+
+Order Deny,Allow
+Deny from all
+

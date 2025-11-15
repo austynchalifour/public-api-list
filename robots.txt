@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Disallow admin areas if added in future
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /data/
+
+# Sitemap location
+Sitemap: http://localhost/sitemap.php
+
